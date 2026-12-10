@@ -34,3 +34,7 @@ All 27 runs are tabulated in [`report.pdf`](report.pdf).
 pip install -r requirements.txt
 python mf_grid_search.py
 ```
+
+## License
+
+Code under the [MIT License](LICENSE). MovieLens 100K is not included; it is provided by GroupLens under its own terms.
